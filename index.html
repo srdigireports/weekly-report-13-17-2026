@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly SEO & Dev Report — April 13–17, 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0c1220;--ink-soft:#3d4a5c;--ink-muted:#8896a7;--surface:#f6f7f9;--card:#fff;--accent:#2e5bff;--accent-glow:rgba(46,91,255,.12);--green:#0d9f6e;--green-bg:#eafaf3;--amber:#cf8a00;--amber-bg:#fff8e6;--blue-bg:#eef3ff;--purple:#7c3aed;--purple-bg:#f3eeff;--border:#e4e8ee;--border-active:#2e5bff;--radius:16px;--radius-sm:10px;--shadow-sm:0 1px 3px rgba(12,18,32,.04);--shadow-md:0 4px 24px rgba(12,18,32,.07);--shadow-lg:0 12px 48px rgba(12,18,32,.10);--font-display:'Fraunces',Georgia,serif;--font-body:'Outfit',-apple-system,sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:var(--font-body);background:var(--surface);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.6}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes slideDown{from{opacity:0;max-height:0}to{opacity:1;max-height:800px}}.fade-up{animation:fadeUp .6s cubic-bezier(.22,1,.36,1) both}.delay-1{animation-delay:.08s}.delay-2{animation-delay:.16s}.delay-3{animation-delay:.24s}.delay-4{animation-delay:.32s}
+.container{max-width:1060px;margin:0 auto;padding:0 24px}
+.hero{background:linear-gradient(145deg,#0c1220 0%,#162038 40%,#1e3060 100%);padding:56px 0 48px;position:relative;overflow:hidden}.hero::before{content:'';position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.03'/%3E%3C/svg%3E");pointer-events:none}.hero::after{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(46,91,255,.08)0%,transparent 70%);top:-200px;right:-100px;pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:32px}.hero-label{font-size:11px;font-weight:700;color:rgba(255,255,255,.4);text-transform:uppercase;letter-spacing:.2em;margin-bottom:12px}.hero h1{font-family:var(--font-display);font-size:clamp(28px,4vw,42px);font-weight:800;color:#fff;line-height:1.15;letter-spacing:-.02em}.hero h1 span{background:linear-gradient(135deg,#6b9aff,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero-date{font-size:15px;color:rgba(255,255,255,.5);margin-top:12px;font-weight:400}
+.hero-stats{display:flex;gap:12px;flex-wrap:wrap}.hero-stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px 24px;text-align:center;backdrop-filter:blur(8px);min-width:100px;transition:transform .3s,border-color .3s}.hero-stat:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.2)}.hero-stat-val{font-family:var(--font-display);font-size:30px;font-weight:800;line-height:1}.hero-stat-val.green{color:#34d399}.hero-stat-val.blue{color:#60a5fa}.hero-stat-val.amber{color:#fbbf24}.hero-stat-val.purple{color:#c084fc}.hero-stat-label{font-size:10px;color:rgba(255,255,255,.45);font-weight:600;text-transform:uppercase;letter-spacing:.12em;margin-top:6px}
+.toolbar{padding:24px 0 0;position:sticky;top:0;z-index:100;background:var(--surface)}.toolbar::after{content:'';position:absolute;bottom:-20px;left:0;right:0;height:20px;background:linear-gradient(to bottom,var(--surface),transparent);pointer-events:none}
+.hotel-filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.hotel-btn{padding:7px 18px;border-radius:100px;border:1.5px solid var(--border);background:var(--card);color:var(--ink-soft);font-family:var(--font-body);font-size:12px;font-weight:600;cursor:pointer;transition:all .25s}.hotel-btn:hover{border-color:var(--accent);color:var(--accent)}.hotel-btn.active{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 2px 12px rgba(46,91,255,.25)}
+.tab-bar{display:flex;gap:4px;background:#ebeef2;border-radius:14px;padding:4px;margin-bottom:24px}.tab-btn{flex:1;padding:13px 8px;border-radius:11px;border:none;background:transparent;font-family:var(--font-body);font-size:12px;font-weight:700;color:var(--ink-muted);cursor:pointer;transition:all .3s;white-space:nowrap}.tab-btn:hover{color:var(--ink-soft)}.tab-btn.active{background:var(--card);color:var(--ink);box-shadow:var(--shadow-sm)}
+.section{display:none;padding-bottom:40px}.section.active{display:block;animation:fadeIn .35s ease}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:32px}.stat-card{text-align:center;padding:24px 16px;border-radius:var(--radius);background:var(--card);border:1px solid var(--border);transition:transform .3s,box-shadow .3s}.stat-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}.stat-card-val{font-family:var(--font-display);font-size:34px;font-weight:800;line-height:1}.stat-card-val.purple{color:#7c3aed}.stat-card-val.blue{color:var(--accent)}.stat-card-val.green{color:var(--green)}.stat-card-val.amber{color:var(--amber)}.stat-card-val.teal{color:#0891b2}.stat-card-label{font-size:11px;color:var(--ink-muted);font-weight:600;text-transform:uppercase;letter-spacing:.1em;margin-top:8px}
+.summary-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:28px 32px;margin-bottom:16px;transition:all .3s}.summary-card:hover{box-shadow:var(--shadow-md);border-color:#d0d7e2}.summary-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:12px}.summary-hotel-info{display:flex;align-items:center;gap:14px}.hotel-avatar{width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;font-family:var(--font-display);font-weight:800;font-size:18px;color:#fff;flex-shrink:0}.summary-hotel-name{font-family:var(--font-display);font-size:18px;font-weight:700}.summary-hotel-meta{font-size:12px;color:var(--ink-muted);font-weight:500;margin-top:2px}.summary-text{font-size:13.5px;color:var(--ink-soft);line-height:1.75;margin-bottom:20px}
+.wins-box{background:var(--green-bg);border:1px solid #c6f0dc;border-radius:var(--radius-sm);padding:18px 20px}.wins-label{font-size:10px;font-weight:700;color:var(--green);text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px}.wins-tags{display:flex;flex-wrap:wrap;gap:6px}.win-tag{padding:5px 14px;background:#fff;border:1px solid #d1fae5;border-radius:8px;font-size:12px;color:#065f46;font-weight:500;transition:all .2s}.win-tag:hover{background:#d1fae5}
+.task-card{background:var(--card);border:1.5px solid var(--border);border-radius:var(--radius);margin-bottom:10px;overflow:hidden;transition:all .3s}.task-card.open{border-color:var(--border-active);box-shadow:var(--shadow-md)}.task-card.open.dev-card{border-color:#3b82f6}.task-card.open.design-card{border-color:#7c3aed}.task-card.open.aio-card{border-color:#0891b2}
+.task-head{padding:17px 24px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;user-select:none;transition:background .2s}.task-head:hover{background:#fafbfc}.task-head-left{display:flex;align-items:center;gap:14px;flex:1;min-width:0}.task-icon{font-size:20px;flex-shrink:0;width:36px;height:36px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:var(--accent-glow)}.dev-card .task-icon{background:rgba(59,130,246,.1)}.design-card .task-icon{background:rgba(124,58,237,.1)}.aio-card .task-icon{background:rgba(8,145,178,.1)}.task-title{font-size:14px;font-weight:700;color:var(--ink);margin-bottom:2px}.task-meta{font-size:11px;color:var(--ink-muted);font-weight:500}
+.task-head-right{display:flex;align-items:center;gap:10px;flex-shrink:0}.chevron{font-size:16px;color:var(--ink-muted);transition:transform .3s;line-height:1}.task-card.open .chevron{transform:rotate(180deg)}
+.task-body{display:none;padding:0 24px 22px;border-top:1px solid #f1f3f6;animation:slideDown .35s ease}.task-card.open .task-body{display:block}.task-body-inner{padding-top:18px}.task-columns{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:18px}.task-col-label{font-size:10px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:7px}.task-col-text{font-size:13px;color:var(--ink-soft);line-height:1.65}
+.task-links-label{font-size:10px;font-weight:700;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}.task-links{display:flex;flex-wrap:wrap;gap:7px}
+.badge{display:inline-block;padding:4px 14px;border-radius:100px;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}.badge-green{background:var(--green-bg);color:var(--green)}.badge-amber{background:var(--amber-bg);color:var(--amber)}.badge-blue{background:var(--blue-bg);color:var(--accent)}.badge-purple{background:var(--purple-bg);color:var(--purple)}.badge-complete{display:inline-flex;align-items:center;gap:5px;padding:5px 15px;border-radius:100px;background:var(--green-bg);color:var(--green);font-size:12px;font-weight:700}
+.link-pill{display:inline-flex;align-items:center;gap:5px;padding:5px 14px;background:var(--blue-bg);color:var(--accent);border:1px solid #d4e0ff;border-radius:100px;font-size:11px;font-weight:600;text-decoration:none;transition:all .25s;white-space:nowrap}.link-pill:hover{background:var(--accent);color:#fff;border-color:var(--accent);transform:translateY(-1px);box-shadow:0 3px 12px rgba(46,91,255,.2)}.link-pill svg{width:12px;height:12px}
+.dev-num{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#3b82f6,#60a5fa);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:12px;flex-shrink:0}.design-num{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#7c3aed,#a78bfa);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:12px;flex-shrink:0}.aio-num{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,#0891b2,#22d3ee);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:14px;flex-shrink:0}
+/* AIO Banner */
+.aio-banner{background:var(--card);border:1.5px solid #0891b2;border-radius:var(--radius);padding:28px 32px;margin-bottom:24px;position:relative;overflow:hidden}.aio-banner::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#0891b2,#06b6d4,#22d3ee)}.aio-banner-header{display:flex;align-items:center;gap:12px;margin-bottom:14px}.aio-banner-icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#0891b2,#06b6d4);display:flex;align-items:center;justify-content:center;font-size:22px;color:#fff;flex-shrink:0}.aio-banner-title{font-family:var(--font-display);font-size:18px;font-weight:700;color:var(--ink)}.aio-banner-subtitle{font-size:12px;color:var(--ink-muted);font-weight:500}.aio-banner-text{font-size:13.5px;color:var(--ink-soft);line-height:1.75;margin-bottom:18px}
+.aio-props{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin-bottom:18px}.aio-prop{padding:14px 18px;border-radius:12px;background:var(--surface);border:1px solid var(--border);transition:all .25s}.aio-prop:hover{border-color:#0891b2;background:#ecfeff}.aio-prop-name{font-size:13px;font-weight:700;color:var(--ink);margin-bottom:4px}.aio-prop-detail{font-size:11px;color:var(--ink-muted);line-height:1.5}
+.aio-insight{font-size:13px;color:var(--ink-soft);line-height:1.7;padding:16px 20px;background:#ecfeff;border:1px solid #a5f3fc;border-radius:10px}.aio-insight strong{color:var(--ink)}
+.footer{text-align:center;padding:40px 0 28px;font-size:12px;color:var(--ink-muted);font-weight:500;border-top:1px solid var(--border);margin-top:20px}
+@media(max-width:700px){.hero{padding:40px 0 36px}.hero-stats{width:100%}.hero-stat{flex:1;min-width:70px;padding:12px 8px}.hero-stat-val{font-size:22px}.task-columns{grid-template-columns:1fr}.stat-row{grid-template-columns:1fr 1fr}.summary-card{padding:22px 20px}.tab-btn{font-size:10.5px;padding:11px 4px}.hotel-btn{font-size:11px;padding:6px 13px}.aio-props{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section class="hero"><div class="container">
+<div class="hero-inner fade-up"><div>
+<div class="hero-label">Weekly Performance Report</div>
+<h1>SEO & Development<br><span>Task Report</span></h1>
+<div class="hero-date">13 April — 17 April, 2026</div>
+</div>
+<div class="hero-stats">
+<div class="hero-stat fade-up delay-1"><div class="hero-stat-val green" id="heroTotal">30</div><div class="hero-stat-label">Total Tasks</div></div>
+<div class="hero-stat fade-up delay-2"><div class="hero-stat-val blue" id="heroCompleted">24</div><div class="hero-stat-label">Completed</div></div>
+<div class="hero-stat fade-up delay-3"><div class="hero-stat-val purple">7</div><div class="hero-stat-label">Design Tasks</div></div>
+<div class="hero-stat fade-up delay-4"><div class="hero-stat-val amber">7</div><div class="hero-stat-label">Properties</div></div>
+</div></div></div></section>
+
+<div class="toolbar"><div class="container">
+<div class="hotel-filters" id="hotelFilters"></div>
+<div class="tab-bar">
+<button class="tab-btn active" data-tab="summary" onclick="switchTab('summary')">📊 Summary</button>
+<button class="tab-btn" data-tab="seo" onclick="switchTab('seo')">🔍 SEO Tasks</button>
+<button class="tab-btn" data-tab="dev" onclick="switchTab('dev')">💻 Dev Tasks</button>
+<button class="tab-btn" data-tab="design" onclick="switchTab('design')">🎨 Design</button>
+<button class="tab-btn" data-tab="aio" onclick="switchTab('aio')">🤖 AIO & AI Visibility</button>
+</div></div></div>
+
+<div class="container">
+<div class="section active" id="section-summary"></div>
+<div class="section" id="section-seo"></div>
+<div class="section" id="section-dev"></div>
+<div class="section" id="section-design"></div>
+<div class="section" id="section-aio">
+<div class="aio-banner fade-up">
+<div class="aio-banner-header">
+<div class="aio-banner-icon">🤖</div>
+<div><div class="aio-banner-title">AI Visibility & AIO Optimization</div>
+<div class="aio-banner-subtitle">PEEC AI Monitoring — All Properties Updated This Week</div></div>
+</div>
+<p class="aio-banner-text">This week we expanded our AI visibility monitoring across all properties via <strong>PEEC AI</strong>. New prompts were added for each property to track visibility and sentiment across AI search engines (ChatGPT, Perplexity, Gemini, and other LLMs). The focus this cycle was on <strong>seasonal queries and key upcoming events</strong> — ensuring our properties surface in AI-generated answers for summer travel, Coachella aftershock, and boutique hotel recommendations.</p>
+<div class="aio-props">
+<div class="aio-prop"><div class="aio-prop-name">Hotel June</div><div class="aio-prop-detail">Seasonal prompts added for summer LA stays, boutique hotels near LAX, and West LA experiences.</div></div>
+<div class="aio-prop"><div class="aio-prop-name">Proper Hotel</div><div class="aio-prop-detail">Prompts updated for SMP, Austin, and DTLA — targeting luxury boutique and event travel queries.</div></div>
+<div class="aio-prop"><div class="aio-prop-name">Shelborne</div><div class="aio-prop-detail">New prompts for Miami Beach summer, beachfront hotels, and pool/beach experience queries.</div></div>
+<div class="aio-prop"><div class="aio-prop-name">Avalon Hotel</div><div class="aio-prop-detail">Festival, family, and summer queries for both Beverly Hills and Palm Springs properties.</div></div>
+<div class="aio-prop"><div class="aio-prop-name">Culver Hotel</div><div class="aio-prop-detail">Boutique hotel and Culver City area prompts added for local discovery optimization.</div></div>
+<div class="aio-prop"><div class="aio-prop-name">Montauk Yacht Club</div><div class="aio-prop-detail">Summer Hamptons, surf, spa, and waterfront dining queries tracked.</div></div>
+<div class="aio-prop"><div class="aio-prop-name">Ingleside Estate</div><div class="aio-prop-detail">Palm Springs boutique, wellness retreat, and desert experience prompts added.</div></div>
+</div>
+<div class="aio-insight">
+<strong>🎯 What We're Tracking:</strong> Visibility across LLM-generated answers, citation frequency, sentiment analysis, and competitive positioning. New seasonal and event-specific prompts ensure we capture emerging search intent as it shifts into summer.<br><br>
+<strong>📈 Next Steps:</strong> Continue monitoring AI citation performance, optimize OTA listicle placements where gaps are identified, and leverage community participation opportunities (Reddit, Quora, niche travel forums) to strengthen AI visibility signals. Dashboard being actively refined with property-specific insights.
+</div>
+</div>
+</div>
+</div>
+<div class="container"><div class="footer">Weekly Task Report · Prepared by SEO & Dev Team · Week of April 13–17, 2026</div></div>
+
+<script>
+const HOTELS=["All Properties","Hotel June","Proper Hotel","Shelborne","Avalon Hotel","Culver Hotel","Montauk Yacht Club","Ingleside Estate"];
+const HOTEL_COLORS={"Hotel June":"#2e5bff","Proper Hotel":"#7c3aed","Shelborne":"#0891b2","Avalon Hotel":"#dc2626","Culver Hotel":"#059669","Montauk Yacht Club":"#0369a1","Ingleside Estate":"#b45309"};
+
+const SEO_TASKS=[
+{id:1,hotel:"Avalon Hotel",source:"Asana",title:"APS Family Blog Published",category:"Content",description:"Published the blog with a featured image, clear content hierarchy, and well-structured layout for improved readability.",action:"Blog published with structured headings, strategic internal linking, and FAQs supported by proper schema implementation for enhanced SEO and usability.",links:[{label:"Live Blog Post",url:"https://www.avalon-hotel.com/palm-springs/blog/where-to-stay-in-palm-springs-with-family-this-summer-avalon-hotel/"}],status:"Blog Posted"},
+{id:2,hotel:"Shelborne",source:"Weekly SEO Task",title:"LLM Em Dash (—) Content Cleanup",category:"AI SEO",description:"Following Google's core and spam updates, conducted content review to identify areas that may appear overly AI-generated.",action:"Identified pages with excessive em dash usage impacting readability and content quality signals.",links:[{label:"Shelborne Sheet",url:"https://docs.google.com/spreadsheets/d/1TPVUT1TtUu0e0nZ1pyZXQgqx6zEfmNzuBJ2GphNaMpY/edit?gid=1865564493#gid=1865564493"}],status:"In Progress"},
+{id:3,hotel:"Culver Hotel",source:"Weekly SEO Task",title:"LLM Em Dash (—) Content Cleanup",category:"AI SEO",description:"Content review to identify AI-pattern signals across Culver Hotel pages.",action:"Pages with em dash overuse being identified and refined for better content quality.",links:[{label:"Culver Sheet",url:"https://docs.google.com/spreadsheets/d/1TPVUT1TtUu0e0nZ1pyZXQgqx6zEfmNzuBJ2GphNaMpY/edit?gid=1947353656#gid=1947353656"}],status:"In Progress"},
+{id:4,hotel:"Montauk Yacht Club",source:"Weekly SEO Task",title:"LLM Em Dash (—) Content Cleanup",category:"AI SEO",description:"Content review to identify AI-pattern signals across MYC pages.",action:"Em dash overuse addressed — content refined for stronger quality signals.",links:[{label:"MYC Sheet",url:"https://docs.google.com/spreadsheets/d/1TPVUT1TtUu0e0nZ1pyZXQgqx6zEfmNzuBJ2GphNaMpY/edit?gid=248546264#gid=248546264"}],status:"Implemented"},
+{id:5,hotel:"Hotel June",subProperties:["Hotel June","Proper","Ingleside Estate","Avalon","Culver Hotel"],source:"Weekly SEO Task",title:"UI/UX Checks — Cross-Portfolio",category:"CRO / UX",description:"Conducted weekly UI/UX checks across all website pages to ensure each page is active, responsive, and equipped with correct assets and up-to-date information.",action:"Identified several pages with 404 errors, inactive CTAs, and layout glitches — resolved those issues across properties.",links:[{label:"UI/UX Audit Sheet",url:"https://docs.google.com/spreadsheets/d/1kuk7Odm06u0iUPBwvxg_tQ_o1MQeCd6b7CzYcyERnj4/edit?gid=1977937269#gid=1977937269"}],status:"In Progress"},
+{id:6,hotel:"Hotel June",subProperties:["Hotel June","Ingleside Estate"],source:"Weekly SEO Task",title:"Image Optimization — Hotel June & Ingleside",category:"Performance",description:"Identified pages with large image files negatively impacting loading speed and user experience.",action:"Optimizing large images by reducing file sizes, adjusting dimensions, and implementing lazy loading where necessary.",links:[{label:"Hotel June",url:"https://docs.google.com/spreadsheets/d/1DxaTXtdiqXXzW_VCBUAWasAVk_A5yaGPvcPi4ToBMtg/edit?gid=1032755442#gid=1032755442"},{label:"Ingleside Estate",url:"https://docs.google.com/spreadsheets/d/1DxaTXtdiqXXzW_VCBUAWasAVk_A5yaGPvcPi4ToBMtg/edit?gid=786319143#gid=786319143"}],status:"In Progress"},
+{id:7,hotel:"Proper Hotel",subProperties:["SMP","Austin","Shelborne","Avalon"],source:"Weekly GMB Task",title:"GMB Weekly Postings Updated",category:"Local SEO",description:"Weekly GMB posts updated across multiple properties for active local presence and audience engagement.",action:"Highlighted ongoing offers and upcoming updates through GMB posts. Tracking performance and insights to optimize further.",links:[{label:"GMB Posting Doc",url:"https://docs.google.com/document/d/1UGv2M4E3CX1ZVnZrm1Pgwf-RV8GqWr48DemIgS8dCeo/edit?tab=t.dukb5edposju"}],status:"Update Posted"},
+];
+
+const DEV_TASKS=[
+{id:1,hotel:"Hotel June",source:"Asana",title:"HJWLA Offers Page Updates",description:"Working on changes to the Offer pages for Hotel June West LA.",link:"https://app.asana.com/1/361605662576941/project/1211473903610977/task/1213411334225016?focus=true",status:"In Progress"},
+{id:2,hotel:"Proper Hotel",source:"Asana",title:"Spring Savings Offer Added",description:"Removed Linger Longer offer and added new Spring Savings offer across Proper.",link:"https://app.asana.com/1/361605662576941/project/1211473903610977/task/1214033699646916?focus=true",status:"Done"},
+{id:3,hotel:"Montauk Yacht Club",source:"Asana",title:"MYC Surf Experience Page Updated",description:"Changes on Surfing section in the Experience page.",link:"https://app.asana.com/1/361605662576941/project/1211473903610977/task/1214040909667826?focus=true",status:"Done"},
+{id:4,hotel:"Montauk Yacht Club",source:"Asana",title:"MYC Room Edits — New Rooms Added",description:"Addition of new rooms and updates on existing room listings.",link:"https://app.asana.com/1/361605662576941/project/1211473903610977/task/1214042536598736?focus=true",status:"Done"},
+{id:5,hotel:"Avalon Hotel",source:"Asana",title:"APS Bungalow Escape Offer Updated",description:"Updated the Bungalow Escape offer on Avalon Palm Springs.",link:"https://app.asana.com/1/361605662576941/project/1211473903610977/task/1214035703301328?focus=true",status:"Done"},
+{id:6,hotel:"Avalon Hotel",source:"Asana",title:"ABH + APS + ING — Spring Savings Added",description:"Added SPRING SAVINGS offer and removed outdated offers across Avalon Beverly Hills, Palm Springs, and Ingleside Estate.",link:"https://app.asana.com/1/361605662576941/project/1211473903610977/task/1214022575116240?focus=true",status:"Done"},
+{id:7,hotel:"Avalon Hotel",source:"Asana",title:"ABH — Avalon Hour Menu Updated",description:"Updated the Avalon Hour menu on Avalon Beverly Hills.",link:"https://app.asana.com/1/361605662576941/project/1209206771257843/task/1214063037891086?focus=true",status:"Done"},
+{id:8,hotel:"Avalon Hotel",source:"Asana",title:"ABH — Avalon Hour Event Changes",description:"Removed date & time of Avalon Hour event per request.",link:"https://app.asana.com/1/361605662576941/inbox/1211472688196060/item/1214064491482477/story/1214064437286327?focus=true",status:"Done"},
+{id:9,hotel:"Ingleside Estate",source:"Dev",title:"Ingleside Press — New Press Added",description:"Addition of new press content to the Ingleside Estate press page.",link:"https://inglesideestate.com/press",status:"Done"},
+{id:10,hotel:"Montauk Yacht Club",source:"Asana",title:"JOB Surf Landing Page Created",description:"Jamie O'Brien Surf landing page created as a premium experiential offering.",link:"https://app.asana.com/1/361605662576941/inbox/1211472688196060/item/1214102542029904/story/1214104613780224?focus=true",status:"Done"},
+{id:11,hotel:"Montauk Yacht Club",source:"Asana",title:"MYC Spa & Wellness Pages Updated",description:"Updates implemented on spa and wellness pages for MYC.",link:"https://app.asana.com/1/361605662576941/project/1209206771257843/task/1214102498331584?focus=true",status:"Done"},
+{id:12,hotel:"Proper Hotel",source:"Asana",title:"SMP — Virtual Tour Links Added",description:"Added virtual tour links in the guestrooms section of the Santa Monica Proper rooms page.",link:"https://app.asana.com/1/361605662576941/project/1211473903610977/task/1214108656781899?focus=true",status:"Done"},
+{id:13,hotel:"Montauk Yacht Club",source:"Asana",title:"MYC Restaurants — Alba Spiaggia Added",description:"Added Alba Spiaggia section to the MYC restaurant page.",link:"https://app.asana.com/1/361605662576941/project/1209206771257843/task/1214106148962558?focus=true",status:"Done"},
+{id:14,hotel:"Montauk Yacht Club",source:"Asana",title:"Alba Spiaggia Landing Page Created",description:"Created the standalone Alba Spiaggia landing page for MYC.",link:"https://app.asana.com/1/361605662576941/inbox/1211472688196060/item/1214102542029904/story/1214104613780224?focus=true",status:"Done"},
+{id:15,hotel:"Montauk Yacht Club",source:"Asana",title:"MYC Gallery Images Updated",description:"Updated images in the MYC gallery page.",link:"https://app.asana.com/1/361605662576941/project/1209206771257843/task/1214108693422001?focus=true",status:"Done"},
+];
+
+const DESIGN_TASKS=[
+{id:1,hotel:"Shelborne",source:"Design",title:"SMB Neighbourhood Page — AI Prototype",description:"Created prototype structure of the Shelborne Miami Beach Neighbourhood page optimized for AI.",status:"Done"},
+{id:2,hotel:"Hotel June",source:"Design",title:"HJ Amenities & Happenings — Figma Designs",description:"Two new Figma designs created for the Amenities and Happenings pages for Hotel June.",status:"Done"},
+{id:3,hotel:"Montauk Yacht Club",source:"Design",title:"MYC Neighborhood Page Design",description:"Montauk Yacht Club Neighborhood page design completed.",status:"Done"},
+{id:4,hotel:"Proper Hotel",source:"Dev",title:"Events Automation POC",description:"Events Automation proof-of-concept — team actively working on it.",status:"In Progress"},
+{id:5,hotel:"Proper Hotel",source:"Dev",title:"Namastay Integration — DTLA + SMP",description:"Namastay integration in progress for DTLA and Santa Monica Proper. Targeting go-live early next week after QA.",status:"In Progress"},
+{id:6,hotel:"Hotel June",source:"Design",title:"HJWL Page Design — Approved",description:"Figma/design has been created and approved for the HJWL page — ready for development.",status:"Done"},
+{id:7,hotel:"Hotel June",source:"Design",title:"HJWL Weddings Page Design",description:"HJWL Wedding's page design has been completed. Development scheduled for next week.",status:"In Progress"},
+];
+
+const SUMMARY=[
+{hotel:"Hotel June",summary:"Weekly UI/UX checks conducted across all pages — identified 404 errors, inactive CTAs, and layout glitches and resolved issues. Image optimization in progress. HJWLA Offers page updates in progress. Two new Figma designs created for Amenities and Happenings pages. HJWL page design created and approved. Wedding's page design completed (development next week). PEEC AI visibility analysis updated with new seasonal prompts.",wins:["Cleaner site experience with 404 fixes and CTA restorations","Faster page loads via image compression","New page designs (Amenities & Happenings) expanding content","Approved HJWL design ready for development","Wedding page pipeline strengthens events vertical"],seo:2,dev:1,design:3},
+{hotel:"Proper Hotel",summary:"UI/UX checks conducted. GMB weekly posts updated for Santa Monica and Austin. Linger Longer offer removed and Spring Savings offer added. SMP Guestroom Virtual Tour links added to rooms page. Events Automation POC in progress. Namastay integration in progress for DTLA + SMP (live early next week after QA). PEEC AI visibility prompts updated.",wins:["Spring Savings captures seasonal booking intent","Virtual Tour links drive higher room engagement","Events automation will streamline event management","Namastay integration nearing go-live for DTLA + SMP"],seo:1,dev:2,design:2},
+{hotel:"Shelborne",summary:"LLM \"—\" content cleanup in progress — identifying and refining pages with AI-pattern signals. GMB weekly posts updated. SMB Neighbourhood page prototype structure created for AI. PEEC AI visibility prompts updated.",wins:["Content quality aligned with Google's core update","Active GMB posting strengthens local presence","Neighbourhood prototype advances local intent targeting"],seo:1,dev:0,design:1},
+{hotel:"Avalon Hotel",summary:"APS Family blog published with structured headings, internal links, and FAQ schema. UI/UX checks conducted. Bungalow Escape offer updated. Spring Savings added and outdated offers removed on ABH, APS, and ING. Avalon Hour menu updated and event date/time removed. GMB weekly posts updated. PEEC AI visibility prompts updated.",wins:["Family blog with FAQ schema strengthens organic visibility","Spring Savings captures seasonal demand","Cleaner offers page improves UX and conversion","Refreshed menus and events keep content current"],seo:1,dev:5,design:0},
+{hotel:"Culver Hotel",summary:"LLM \"—\" content cleanup in progress. UI/UX checks conducted. PEEC AI visibility prompts updated.",wins:["Proactive content quality improvements","UI/UX audit ensures consistent site experience"],seo:1,dev:0,design:0},
+{hotel:"Montauk Yacht Club",summary:"LLM \"—\" content cleanup completed. Surf Experience page updated. New rooms added and existing rooms updated. Jamie O'Brien Surf landing page created. Spa and Wellness pages updated. Alba Spiaggia section added to Restaurants page and standalone landing page created. Gallery images updated. MYC Neighbourhood page design completed. PEEC AI visibility prompts updated.",wins:["JOB Surf landing page creates premium experiential offering","Alba Spiaggia expands F&B presence and discovery","Multiple page refreshes enhance user journey","Neighbourhood design strengthens local content"],seo:1,dev:7,design:1},
+{hotel:"Ingleside Estate",summary:"UI/UX checks conducted. Image optimization in progress. New press content added. Spring Savings offer added. PEEC AI visibility prompts updated.",wins:["Fresh press content strengthens brand authority","Spring Savings captures seasonal demand","Image optimization improves performance"],seo:1,dev:1,design:0},
+];
+
+const CATEGORY_ICONS={"On-Page SEO":"🏷️","Technical SEO":"⚙️","Content":"✍️","Local SEO":"📍","CRO / UX":"🎯","AI SEO":"🤖","Performance":"⚡","Content Strategy":"📋"};
+const extLink=`<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3H3v10h10v-3M9 2h5v5M14 2L7 9"/></svg>`;
+let activeTab="summary",selectedHotel="All Properties";
+
+function badgeHTML(s){if(!s)return'';const l=s.toLowerCase();let c='badge-green';if(l.includes('progress'))c='badge-amber';else if(l.includes('analysis'))c='badge-blue';else if(l.includes('content'))c='badge-purple';else if(l.includes('posted'))c='badge-green';return`<span class="badge ${c}">${s}</span>`}
+function linkPill(u,l){return`<a class="link-pill" href="${u}" target="_blank" rel="noopener">${extLink} ${l}</a>`}
+function filter(a){return selectedHotel==="All Properties"?a:a.filter(t=>t.hotel===selectedHotel||t.hotel==="All Properties")}
+
+function renderFilters(){document.getElementById('hotelFilters').innerHTML=HOTELS.map(h=>`<button class="hotel-btn ${h===selectedHotel?'active':''}" onclick="selectHotel('${h}')">${h}</button>`).join('')}
+
+function renderSummary(){
+const data=selectedHotel==="All Properties"?SUMMARY:SUMMARY.filter(s=>s.hotel===selectedHotel);
+const sc=filter(SEO_TASKS).length,dc=filter(DEV_TASKS).length,gc=filter(DESIGN_TASKS).length;
+const comp=filter(SEO_TASKS).filter(t=>["Implemented","Blog Posted","Update Posted","Analysis Done"].includes(t.status)).length+filter(DEV_TASKS).filter(t=>t.status==="Done").length+filter(DESIGN_TASKS).filter(t=>t.status==="Done").length;
+const total=sc+dc+gc;const pct=total>0?Math.round(comp/total*100):0;
+let h=`<div class="stat-row fade-up">
+<div class="stat-card"><div class="stat-card-val purple">${sc}</div><div class="stat-card-label">SEO Tasks</div></div>
+<div class="stat-card"><div class="stat-card-val blue">${dc}</div><div class="stat-card-label">Dev Tasks</div></div>
+<div class="stat-card"><div class="stat-card-val teal">${gc}</div><div class="stat-card-label">Design</div></div>
+<div class="stat-card"><div class="stat-card-val green">${pct}%</div><div class="stat-card-label">Completion</div></div>
+<div class="stat-card"><div class="stat-card-val amber">${data.length}</div><div class="stat-card-label">Hotels</div></div></div>`;
+data.forEach((s,i)=>{const c=HOTEL_COLORS[s.hotel]||"#2e5bff";const meta=[s.seo&&`${s.seo} SEO`,s.dev&&`${s.dev} Dev`,s.design&&`${s.design} Design`].filter(Boolean).join(' · ')||'Monitoring';
+h+=`<div class="summary-card fade-up delay-${Math.min(i+1,4)}"><div class="summary-header"><div class="summary-hotel-info"><div class="hotel-avatar" style="background:linear-gradient(135deg,${c},${c}aa)">${s.hotel.charAt(0)}</div><div><div class="summary-hotel-name">${s.hotel}</div><div class="summary-hotel-meta">${meta} this week</div></div></div><div class="badge-complete">✓ Completed</div></div><p class="summary-text">${s.summary}</p><div class="wins-box"><div class="wins-label">🏆 Expected Key Wins</div><div class="wins-tags">${s.wins.map(w=>`<span class="win-tag">${w}</span>`).join('')}</div></div></div>`;});
+document.getElementById('section-summary').innerHTML=h;document.getElementById('heroTotal').textContent=total;document.getElementById('heroCompleted').textContent=comp;}
+
+function renderSEO(){
+const tasks=filter(SEO_TASKS);let h='';
+tasks.forEach(t=>{const icon=CATEGORY_ICONS[t.category]||'📋';
+h+=`<div class="task-card" id="seo-${t.id}"><div class="task-head" onclick="toggleTask('seo',${t.id})"><div class="task-head-left"><div class="task-icon">${icon}</div><div><div class="task-title">${t.title}</div><div class="task-meta">${t.hotel} · ${t.source} · ${t.category}</div></div></div><div class="task-head-right">${badgeHTML(t.status)}<span class="chevron">▾</span></div></div><div class="task-body"><div class="task-body-inner">${t.subProperties?`<div style="margin-bottom:14px;font-size:12px;color:var(--ink-soft)"><strong style="font-size:10px;color:var(--ink-muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700">Properties: </strong>${t.subProperties.join(' · ')}</div>`:''}<div class="task-columns"><div><div class="task-col-label">What Was Found</div><div class="task-col-text">${t.description}</div></div><div><div class="task-col-label">Action Taken</div><div class="task-col-text">${t.action}</div></div></div><div class="task-links-label">Task Sheets & References</div><div class="task-links">${t.links.map(l=>linkPill(l.url,l.label)).join('')}</div></div></div></div>`;});
+document.getElementById('section-seo').innerHTML=h||'<p style="color:var(--ink-muted);text-align:center;padding:40px 0">No SEO tasks for this property.</p>';}
+
+function renderDev(){
+const tasks=filter(DEV_TASKS);let h='';
+tasks.forEach(t=>{h+=`<div class="task-card dev-card" id="dev-${t.id}"><div class="task-head" onclick="toggleTask('dev',${t.id})"><div class="task-head-left"><div class="dev-num">${t.id}</div><div><div class="task-title">${t.title}</div><div class="task-meta">${t.hotel} · via ${t.source}</div></div></div><div class="task-head-right">${badgeHTML(t.status)}<span class="chevron">▾</span></div></div><div class="task-body"><div class="task-body-inner"><p class="task-col-text" style="margin-bottom:14px">${t.description}</p>${t.link?`<div class="task-links">${linkPill(t.link,'View Task')}</div>`:''}</div></div></div>`;});
+document.getElementById('section-dev').innerHTML=h||'<p style="color:var(--ink-muted);text-align:center;padding:40px 0">No dev tasks for this property.</p>';}
+
+function renderDesign(){
+const tasks=filter(DESIGN_TASKS);let h='';
+tasks.forEach(t=>{h+=`<div class="task-card design-card" id="design-${t.id}"><div class="task-head" onclick="toggleTask('design',${t.id})"><div class="task-head-left"><div class="design-num">${t.id}</div><div><div class="task-title">${t.title}</div><div class="task-meta">${t.hotel} · via ${t.source}</div></div></div><div class="task-head-right">${badgeHTML(t.status)}<span class="chevron">▾</span></div></div><div class="task-body"><div class="task-body-inner"><p class="task-col-text">${t.description}</p></div></div></div>`;});
+document.getElementById('section-design').innerHTML=h||'<p style="color:var(--ink-muted);text-align:center;padding:40px 0">No design tasks for this property.</p>';}
+
+function switchTab(tab){activeTab=tab;document.querySelectorAll('.tab-btn').forEach(b=>b.classList.toggle('active',b.dataset.tab===tab));document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===`section-${tab}`));}
+function selectHotel(h){selectedHotel=h;renderFilters();renderSummary();renderSEO();renderDev();renderDesign();}
+function toggleTask(p,id){const el=document.getElementById(`${p}-${id}`);const w=el.classList.contains('open');document.querySelectorAll(`#section-${p} .task-card`).forEach(c=>c.classList.remove('open'));if(!w)el.classList.add('open');}
+
+renderFilters();renderSummary();renderSEO();renderDev();renderDesign();
+</script>
+</body>
+</html>
